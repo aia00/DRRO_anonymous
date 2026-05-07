@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Experiment outputs
+runs/
+outputs/
+checkpoints/
+wandb/
+ray/
+*.log
+*.csv
+*.jsonl
+
+# Local/private config
+.env
+*.env
+project_paths.env
+
+# Large model/data artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.parquet
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

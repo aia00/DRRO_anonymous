@@ -1,0 +1,16 @@
+# Minimal environment used for the anonymous DRRO training release.
+# Python 3.10 is recommended. CUDA/PyTorch/vLLM/flash-attn versions must be
+# matched to the target machine.
+
+numpy==1.26.4
+tqdm==4.67.3
+hydra-core==1.3.2
+omegaconf==2.3.0
+datasets==4.4.2
+transformers==4.57.3
+peft==0.18.1
+ray==2.54.0
+verl==0.7.1
+torch==2.8.0
+vllm==0.11.0
+flash-attn==2.8.3
